@@ -2,4 +2,21 @@
 
 This is where we'll keep documentation for GenFlow usage, ongoing maintenance, FAQs and troubleshooting topics.
 
+GenFlow encompases several core capabilities, detailed in the linked topics:
+
+* **Unified Framework** for open source code generators that work with API description languages. GenFlow is designed to ensue that each of the integrated codegen libraries works the same way.<br/><br/>
+* **Metadata Services** to describe and categorize the available generator modules, called _GenTemplates_, and their configuration parameters. This allows for consistent access, presentation, search & filter, configuration and execution.<br/><br/>
+* **Project Model** to manage codegen configurations as simple, self-contained mini-projects called _GenTargets_. Each GenTarget wires one or more API descriptions to a specific GenTemplate, and includes a YAML-formatted .gen configuration file, pre-populated with all of the available parameters for easy configuration.<br/><br/>
+* **Lifecycle Management** including GenTarget creation, update, cleaning, and execution.<br/><br/>
+* **Multi-Step Chaining and Pre-Processing** of code generators with optional pre-processing. By default, OpenAPI v2 and v3 inputs are pre-processed through KaiZen-OpenAPI-Normalizer to resolve external references, expand cascading (inherited) properties, and explicate default values for reliable downstream processing.<br/><br/>
+* **Xtend GenTemplate Framework** allows you to create custom GenTemplates in Xtend, a Java-based language with built-in support for template expressions, a complete Eclipse development environment, and other conveniences that make it a great choice for code generation.
+
+
+## Learn More:
+* GenFlow Overview and Concepts \[coming soon\]
+* [GenFlow Metadata Services](./Metadata_Services.md)
+* GenTarget Layout and Configuration \[coming soon\]
+* GenTarget Lifecycle Management \[coming soon\]
+* Generator Chaining and Pre-Processing \[coming soon\]
+* The Xtend GenTemplate Framework \[coming soon\]
 
