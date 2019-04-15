@@ -2,11 +2,11 @@
 
 In GenFlow, a _Codegen Provider_ is a library that generates code, documentation, or other artifacts from a machine-readable API description and/or other inputs. GenFlow defines a separate GenTemplate for each distinct type of code that the Codegen Provider can generate.
 
-This topic describes the process of updating Codegen Providers, specifically Swagger-Codegen and OpenAPI-Generator.
+This topic describes the process of updating Codegen Providers, specifically Swagger Codegen and OpenAPI Generator.
 
-## Swagger-Codegen and Openapi-Generator Libraries
+## Swagger Codegen and OpenAPI Generator Libraries
 
-GenFlow's integration of Swagger-Codegen (SCG) and OpenAPi-Generator (OAG) makes use of an `IGenTemplateGroup` implementation that uses `ServiceLoader` to find all the generation modules and wraps each in an `IGenTemplate` implemenation. (`ServiceLoader` itself is not actually used, but rather the classloader is used to find resources that use the `ServiceLoader` resource naming conventions, and those resources are used to collect generator class names. I don't recall now why `ServiceLoader` wasn't used directly.)
+GenFlow's integration of Swagger Codegen (SCG) and OpenAPI Generator (OAG) makes use of an `IGenTemplateGroup` implementation that uses `ServiceLoader` to find all the generation modules and wraps each in an `IGenTemplate` implemenation. (`ServiceLoader` itself is not actually used, but rather the classloader is used to find resources that use the `ServiceLoader` resource naming conventions, and those resources are used to collect generator class names. I don't recall now why `ServiceLoader` wasn't used directly.)
 
 An additional feature built into the support classes is a capability to manage the offered GenTemplates in a few ways:
 
