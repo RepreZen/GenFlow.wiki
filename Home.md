@@ -14,7 +14,7 @@ GenFlow encompases several core capabilities, detailed in the linked topics:
 
 ## Learn More:
 * GenFlow Overview and Concepts \[coming soon\]
-* [GenFlow Metadata Services](Metadata_Services)
+* [GenFlow Metadata Services](Metadata-Services)
 * GenTarget Layout and Configuration \[coming soon\]
 * GenTarget Lifecycle Management \[coming soon\]
 * Generator Chaining and Pre-Processing \[coming soon\]

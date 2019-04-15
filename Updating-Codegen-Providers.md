@@ -1,5 +1,3 @@
-# Updating Codegen Providers
-
 In GenFlow, a _Codegen Provider_ is a library that generates code, documentation, or other artifacts from a machine-readable API description and/or other inputs. GenFlow defines a separate GenTemplate for each distinct type of code that the Codegen Provider can generate.
 
 This topic describes the process of updating Codegen Providers, specifically Swagger Codegen and OpenAPI Generator.
