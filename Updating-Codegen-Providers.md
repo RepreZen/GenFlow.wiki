@@ -58,7 +58,7 @@ The following procedure details how to make changes to GenFlow sources to upgrad
 1.  Modify the `io.swagger:swagger-codegen` or `org.openapitools:openapi-generator` versions specified in the root-level GenFlow `pom.xml` file. These are managed dependencies that will affect all the GenFlow modules. Do not get confused by dependencies with the same artifact ids but in the `com.reprezen.genflow` group; those are the GenFlow projects that adapt the codegen modules as GenTemplates.<br/><br/>
 2.  Perform a local GenFlow build (generally: `mvn clean install` from the GenFlow working tree root)<br/><br/>
 3.  Edit the module info files that were generated for your new version(s), and alter **DisplayName**, **Suppressed**, and **Vetted** column values as desired.<br/><br/>
-    *   You should leave all the other columns unchanged, except that if you wish, you may also make changes in the **DefaultValue** and **Required** columns of the `modelParams` file. The SCG and OAG configuration objects don't support these options, but altering them here will affect GenTarget files as if they were supported.<br/><br/>
+You should leave all the other columns unchanged, except that if you wish, you may also make changes in the **DefaultValue** and **Required** columns of the `modelParams` file. The SCG and OAG configuration objects don't support these options, but altering them here will affect GenTarget files as if they were supported.<br/><br/>
 4.  Rebuild GenFlow and test locally in your application to ensure that all expected GenTemplates appear with the expected names.<br/><br/>
 5.  Check changes into an appropriate GenFlow repo branch, create a PR, create a test build of your application, merge your PR, etc.
 
